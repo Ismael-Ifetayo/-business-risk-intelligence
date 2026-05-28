@@ -79,4 +79,4 @@ This was my second Claude skill. The key things that make a skill work well:
 ## Author
 
 Built as part of learning Claude Skills by Anthropic.
-Ifetayo
+
